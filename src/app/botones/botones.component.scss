@@ -1,0 +1,40 @@
+.botones {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  padding: 15px 20px;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.naranja {
+  background: orange;
+  color: white;
+}
+
+.morado {
+  background: purple;
+  color: white;
+}
+
+.azul {
+  background: blue;
+  color: white; 
+}
+
+.negro {
+  background: black;
+  color: white;
+}
